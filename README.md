@@ -1,2 +1,14 @@
-# Banner Grabber
-Banner Grabber is a Python-based command-line tool designed for network enumeration and security auditing. It works by establishing a TCP connection to a target host on specified ports and capturing the banner (response text) returned by the service. This information is useful for identifying what software and version is running on a server — a critical step in penetration testing and vulnerability assessment.
+# Python Banner Grabber
+
+A Python utility that connects to open TCP ports and retrieves service/version banners to support authorized network enumeration in a Kali Linux lab.
+
+## Overview
+
+Built as part of my 3rd-year BCA cybersecurity portfolio at Teerthanker Mahaveer University. Pairing banner grabbing with port scanning helps verify what services are actually listening before deeper analysis with Nmap or Wireshark.
+
+## Usage
+
+Replace `<grabber>.py` and flags with your actual script filename and arguments:
+
+```bash
+python3 <grabber>.py 
